@@ -1,0 +1,32 @@
+# ==============================================================
+# Canteen Pre-Order System - Git Ignore Configuration
+# ==============================================================
+
+# Compiled binaries and build output
+target/
+*.class
+
+# Log files
+*.log
+
+# Package formats
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# IDE and Editor configuration
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
